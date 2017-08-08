@@ -7,6 +7,6 @@ First, we need a file for our main class that will look something like this:
 `public class ExampleAntiCheat extends JavaPlugin`
 
 `@Override`
-``
+`public void onEnable() {`
 
-``
+`}`
